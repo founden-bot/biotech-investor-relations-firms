@@ -7,6 +7,7 @@ The firms named by the most companies: LifeSci Advisors (105), ICR Healthcare (5
 - [Search it by firm, company or ticker](https://newscience.ac/biotech-investor-relations-firms)
 - [What the companies of one firm have coming](https://newscience.ac/biotech-investor-relations-firms/lifesci-advisors): FDA decisions, trial results and talks, here for LifeSci Advisors
 - [Follow your own companies](https://newscience.ac/biotech-watchlist): paste names or tickers and see what each has coming. Free, no account
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-investor-relations-firms.csv): one row per firm and company, with the press release that names it
 
 As of December 27, 2026. A firm that no release names is not here, and a company can have changed firm since: the CSV has the date of the release.
